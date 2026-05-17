@@ -1,0 +1,28 @@
+{
+  "name": "proyecto-backend-ms-26132",
+  "version": "1.0.0",
+  "description": "preentrega",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sobolm20/Proyecto-BackEnd-MS-26132.git"
+  },
+  "author": "matias sobol",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sobolm20/Proyecto-BackEnd-MS-26132/issues"
+  },
+  "homepage": "https://github.com/sobolm20/Proyecto-BackEnd-MS-26132#readme",
+  "dependencies": {
+    "nodemailer": "^8.0.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
